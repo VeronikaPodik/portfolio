@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veronika Podik | Narrative Designer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+
+        :root {
+            --bg-color: #121212;
+            --text-color: #e0e0e0;
+            --accent-color: #c9a050;
+            --card-bg: #1e1e1e;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Cinzel', serif;
+            color: #ffffff;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            color: var(--accent-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 10px;
+            margin-top: 40px;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 0;
+            border-bottom: 1px solid #333;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            color: #aaa;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .contact-info a {
+            color: var(--accent-color);
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .project-card {
+            background-color: var(--card-bg);
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 4px solid var(--accent-color);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        .project-title {
+            font-size: 1.5em;
+            margin-top: 0;
+            color: #fff;
+        }
+
+        .project-meta {
+            font-size: 0.9em;
+            color: #888;
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: #000;
+            padding: 10px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 4px;
+            margin-top: 15px;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #e0b860;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .skills-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills-list li {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .skills-list li::before {
+            content: "•";
+            color: var(--accent-color);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        @media (max-width: 600px) {
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+            h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+    <header>
+        <div class="container">
+            <h1>Вероніка Подик</h1>
+            <div class="subtitle">Junior Narrative Designer</div>
+            <div class="contact-info">
+                <a href="mailto:veronikamokoto@gmail.com">Email</a> | 
+                <a href="https://www.linkedin.com/in/sewa-s-086889453/" target="_blank">LinkedIn</a> | 
+                <a href="#projects">Проєкти</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section>
+            <h2>Про мене</h2>
+            <p>Початківець Narrative Designer із практичним досвідом створення нелінійних діалогів та побудови ігрових світів. Поєдную наративну роботу з технічною реалізацією: від структурування сцен у Miro та прототипування в Twine до інтеграції діалогів у Unity / Unreal Engine та написання скриптів.</p>
+        </section>
+
+        <section id="projects">
+            <h2>Проєкти</h2>
+            
+            <div class="project-card">
+                <h3 class="project-title">«Попіл у Облаках» (в розробці)</h3>
+                <div class="project-meta">Наративний концепт | 2026</div>
+                <p>Розробляю концепцію похмурого середньовічного світу для майбутньої гри. Наразі готові: логлайн, синопсис, центральний конфлікт та досьє ключових героїв (Одрі, Лорд Валтерт, Принц Люціан). Спроєктовано схему розгалуження сюжету в Miro.</p>
+                
+                <h4 style="color: var(--accent-color); margin-bottom: 5px;">Фрагменти сценарію:</h4>
+                <ul class="skills-list" style="margin-bottom: 20px;">
+                    <li><strong>Мейн-квест:</strong> опис основної сюжетної лінії.</li>
+                    <li><strong>Сайд-квест:</strong> приклад побічної задачі з варіативністю вибору.</li>
+                    <li><strong>Діалоговий етюд:</strong> приклад розгалуженого діалогу з ключовим NPC.</li>
+                </ul>
+                
+            </div>
+
+        </section>
+
+        <section>
+            <h2>Навички та Інструменти</h2>
+            <div class="skills-grid">
+                <div>
+                    <h3>Hard Skills</h3>
+                    <ul class="skills-list">
+                        <li>Світобудова та лор</li>
+                        <li>Проєктування нелінійних діалогів</li>
+                        <li>Написання квестів</li>
+                        <li>Технічний наратив (Unity, Unreal, Ren'Py)</li>
+                        <li>Веб-технології (HTML, CSS, JS)</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Інструменти</h3>
+                    <ul class="skills-list">
+                        <li>Twine, Miro, Google Docs</li>
+                        <li>Aseprite</li>
+                        <li>Git, VS Code, IDEA</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Досвід та Лідерство</h2>
+            
+            <div class="project-card" style="border-left-color: #555;">
+                <h3 class="project-title">Лідерка кіберспортивної команди та організаторка івентів</h3>
+                <div class="project-meta">Мережа комп'ютерних клубів | 2023 – 2024</div>
+                <ul class="skills-list">
+                    <li>Координувала склад команди, розподіляла обов'язки та вирішувала конфліктні ситуації.</li>
+                    <li>Організовувала внутрішні турніри та тренувальні сесії.</li>
+                    <li>Створювала стратегічні таблиці (Google Sheets) та гайди для підвищення результатів.</li>
+                </ul>
+            </div>
+
+            <div class="project-card" style="border-left-color: #555;">
+                <h3 class="project-title">Модераторка Discord-сервера</h3>
+                <div class="project-meta">Ком'юніті-менеджмент | 2023 – теперішній час</div>
+                <ul class="skills-list">
+                    <li>Підтримувала порядок, слідкувала за дотриманням правил та вирішувала конфлікти.</li>
+                    <li>Керувала системою оповіщень та розробляла концепції для конкурсів і івентів.</li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <footer style="text-align: center; padding: 40px; color: #666; border-top: 1px solid #333; margin-top: 40px;">
+        <p>&copy; 2026 Veronika Podik</p>
+    </footer>
+
+</body>
+</html>
